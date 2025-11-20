@@ -32,6 +32,14 @@
                         <td>
                             <%=supplier.pic_supplier%>
                         </td>
+                         <td>
+                                <a href="/users/<%= user.id %>" class="btn btn-info btn-sm btn-custom">Detail</a>
+                                <a href="/users/<%= user.id %>/edit" class="btn btn-warning btn-sm btn-custom">Edit</a>
+                                <form action="/users/<%= user.id %>?_method=DELETE" method="POST"
+                                    style="display:inline;">
+                                    <button type="submit" class="btn btn-danger btn-sm btn-custom">Hapus</button>
+                                </form>
+                            </td>
                     </tr>
                     <%})%>
             </tbody>

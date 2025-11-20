@@ -1,7 +1,7 @@
 {
   "name": "pwl2_node_js",
   "version": "1.0.0",
-  "type":"module",
+  "type": "module",
   "description": "",
   "main": "app.js",
   "scripts": {
@@ -10,11 +10,12 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-
   "dependencies": {
+    "bcrypt": "^6.0.0",
     "bootstrap": "^5.3.8",
     "ejs": "^3.1.10",
     "express": "^5.1.0",
+    "method-override": "^3.0.0",
     "node-fetch": "^3.3.2"
   }
 }
